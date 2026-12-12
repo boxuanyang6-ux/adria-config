@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.30.0](releases/tag/v1.30.0) | Recently closed tabs can reopen as a group: long-press a site or date header to reopen or delete that group, entries from one site group by date, and all recently closed tabs can reopen at once (clearing asks first); history can open its latest 20 entries without searching (one tab per URL) |
 | [1.29.0](releases/tag/v1.29.0) | Clearing finished downloads now also follows the status filter and search text, so only what the list shows is cleared; long-press a date header in history to open or delete that group; bookmarks can open all at once without filtering first (one tab per URL) |
 | [1.28.0](releases/tag/v1.28.0) | Long-press a site header in the by-site history view to open all of that site's history or delete it; long-press the Ungrouped chip to open or export ungrouped bookmarks; clearing finished downloads is one entry scoped to the current source and type filters (files kept) |
 | [1.27.0](releases/tag/v1.27.0) | With a type filter selected, clear that type's finished download records in one batch (files kept); open all history search results as tabs (one tab per URL); long-press a folder chip to open every bookmark in that folder |
