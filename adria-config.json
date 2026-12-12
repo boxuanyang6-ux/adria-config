@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-12T12:54:11Z",
+  "updatedAt": "2026-12-12T12:57:04Z",
   "update": {
     "versionName": "1.6.0",
     "versionCode": 12,
@@ -16,6 +16,14 @@
       "name": "Github",
       "url": "https:\/\/github.com\/boxuanyang6-ux",
       "icon": "github",
+      "iconUrl": "",
+      "enabled": true
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "url": "https:\/\/bili2233.cn\/OaGLFvP",
+      "icon": "bilibili",
       "iconUrl": "",
       "enabled": true
     }
