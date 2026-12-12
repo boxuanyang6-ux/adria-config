@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.34.0](releases/tag/v1.34.0) | Long-press the cloud banner on the home page or the announcement on About for a menu (new tab, copy, share, add to home shortcuts, dismiss, or turn cloud announcements off); opening the banner now marks it read; minimal home can add recommendations as an element (off by default); toolbox page tools gain Find in page, Add bookmark, Share and Copy link |
 | [1.33.0](releases/tag/v1.33.0) | Long-press recommended shortcuts on the home page or official channels on About for a menu (new tab, copy, share, add to home shortcuts); recommendations can be hidden from there and turned back on in Settings; earlier system downloads can be copied, shared or removed by long-press, keeping the file; history date headers show entry counts |
 | [1.32.0](releases/tag/v1.32.0) | Long-pressing home shortcuts and recent entries now opens a menu (new tab, copy, share, edit/remove), matching bookmarks and history; reader mode joins the toolbox display & reading section; Toolbox and Customize menu move from Data to Browsing in Settings |
 | [1.31.0](releases/tag/v1.31.0) | Long-press a site group header in the tab overview to close that group or keep only it (with undo); the toolbox is grouped into page tools, site & privacy, and display & reading, and the offline dictionary joins it; bookmark/history batch actions fit in one scrolling row; the downloads summary shares a row with clearing finished records |
