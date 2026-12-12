@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.35.0](releases/tag/v1.35.0) | Downloads render in batches (first 50, tap Show more for the rest); recommendations on the standard home page gain their own element switch; exported data now includes settings previously left out and importing a wallpaper mode no longer changes it; Settings search understands words like night, font and wallpaper; back buttons grow to a 48dp touch target |
 | [1.34.0](releases/tag/v1.34.0) | Long-press the cloud banner on the home page or the announcement on About for a menu (new tab, copy, share, add to home shortcuts, dismiss, or turn cloud announcements off); opening the banner now marks it read; minimal home can add recommendations as an element (off by default); toolbox page tools gain Find in page, Add bookmark, Share and Copy link |
 | [1.33.0](releases/tag/v1.33.0) | Long-press recommended shortcuts on the home page or official channels on About for a menu (new tab, copy, share, add to home shortcuts); recommendations can be hidden from there and turned back on in Settings; earlier system downloads can be copied, shared or removed by long-press, keeping the file; history date headers show entry counts |
 | [1.32.0](releases/tag/v1.32.0) | Long-pressing home shortcuts and recent entries now opens a menu (new tab, copy, share, edit/remove), matching bookmarks and history; reader mode joins the toolbox display & reading section; Toolbox and Customize menu move from Data to Browsing in Settings |
