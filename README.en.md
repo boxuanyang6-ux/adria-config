@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.12.0](releases/tag/v1.12.0) | Bottom input expands immediately via editing state machine; downloads can save to a chosen folder; optional network search suggestions, off by default, never in incognito; Report site entry removed |
 | [1.11.0](releases/tag/v1.11.0) | One continuous tab-close animation; bottom input expands and rises with the keyboard; reader line spacing/theme memory, progress and reading time |
 | [1.10.0](releases/tag/v1.10.0) | QR code for the current page, generated on-device and savable as an image; incognito warning and long-address fallback; non-decoding scan entry removed |
 | [1.9.0](releases/tag/v1.9.0) | Search within Settings; search bookmarks and history when the lists grow; duplicate Downloads entry removed |
