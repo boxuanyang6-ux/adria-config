@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-12T12:58:09Z",
+  "updatedAt": "2026-12-12T12:58:21Z",
   "update": {
     "versionName": "1.6.0",
     "versionCode": 12,
@@ -12,18 +12,18 @@
   },
   "socials": [
     {
-      "id": "github",
-      "name": "Github",
-      "url": "https:\/\/github.com\/boxuanyang6-ux",
-      "icon": "github",
-      "iconUrl": "",
-      "enabled": true
-    },
-    {
       "id": "bilibili",
       "name": "哔哩哔哩",
       "url": "https:\/\/bili2233.cn\/OaGLFvP",
       "icon": "bilibili",
+      "iconUrl": "",
+      "enabled": true
+    },
+    {
+      "id": "github",
+      "name": "Github",
+      "url": "https:\/\/github.com\/boxuanyang6-ux",
+      "icon": "github",
       "iconUrl": "",
       "enabled": true
     }
