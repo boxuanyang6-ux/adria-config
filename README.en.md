@@ -17,6 +17,8 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.24.0](releases/tag/v1.24.0) | Download menu can open the source page; bookmarks can edit their URL (https:// may be omitted); long-press a folder chip to export just that folder |
+| [1.23.0](releases/tag/v1.23.0) | Long-press a download card for its menu (copy/share link, download again, copy file name); bookmarks can be renamed from the long-press menu; long-press a recently closed site header to delete that site's entries as a group |
 | [1.22.0](releases/tag/v1.22.0) | Long-press a tab or recently closed entry in the overview for its menu; recently closed entries can be deleted one by one; bookmark and history menus gain delete-this-entry; downloads show completed count and total size |
 | [1.21.0](releases/tag/v1.21.0) | Downloads can be sorted by recent, largest, or name (remembered); recently closed tabs group by site when there are many; filtered or searched bookmarks can all be opened as tabs (up to 20) |
 | [1.20.0](releases/tag/v1.20.0) | Downloads gain a type filter (images/video/audio/docs/apps/archives, combines with status filter) and one-tap clearing of finished records without deleting files; tab overview can group tabs by site (remembered) |
