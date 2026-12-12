@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.19.0](releases/tag/v1.19.0) | History gains a by-site view (counts and latest visit, tap to expand, long-press to delete all history for that site); filtered or searched bookmarks and history can be deleted in one batch; long-press a tab to close other tabs from the same site (undoable) |
 | [1.18.0](releases/tag/v1.18.0) | Bookmarks sort by recently added, name or oldest first (remembered); move filtered or searched bookmarks to a folder in one batch; long-press history to delete all entries for that site (subdomains untouched) |
 | [1.17.0](releases/tag/v1.17.0) | Bookmark folders can be renamed or dissolved (long-press a folder chip; bookmarks are kept); history grouped by Today/Yesterday/Last 7 days/Earlier; Clear data left the toolbox, remains in Settings |
 | [1.16.0](releases/tag/v1.16.0) | Bookmark folders: long-press to move, filter by folder, kept through import/export; tapping a download-complete notification opens the file; notification-off state explained with a path to enable |
