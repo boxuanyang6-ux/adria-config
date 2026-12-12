@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-12T13:02:20Z",
+  "updatedAt": "2026-12-12T13:31:52Z",
   "update": {
-    "versionName": "1.6.1",
-    "versionCode": 13,
-    "downloadUrl": "https:\/\/github.com\/boxuanyang6-ux\/adria-config\/releases\/download\/v1.6.0\/Adria-1.6.0.apk",
+    "versionName": "1.6.3",
+    "versionCode": 15,
+    "downloadUrl": "https:\/\/github.com\/boxuanyang6-ux\/adria-config\/releases\/download\/v1.6.3\/Adria-1.6.3.apk",
     "changelog": "本次更新\n•\n底部地址栏的刷新图标改为逆时针圆形箭头。\n•\n修复刷新图标圆弧与箭头衔接不准确、看起来像被压弯的问题。\n•\n同步修正方向锁定图标的箭头位置，使圆弧与箭头自然衔接。\n•\n保持原有线条粗细、莫奈动态取色，以及加载中切换为停止图标的交互。\n说明\n•\n本次为视觉细节修复，没有删除或改变现有浏览功能。\n•\n可直接覆盖安装，书签、历史记录、设置和其他应用数据会保留。\n•\n系统要求：Android 8.0 或更高版本。",
     "mandatory": false,
     "apkSize": 5800485,
-    "apkSha256": "47cde123a09290d3e39924e4df88f82170051511545a8ad1deeccab16c87910e"
+    "apkSha256": "0e219925723eb05b38c43ec4d2bcdeae8cc7657aa723149fd806c3db12a4e1ed"
   },
   "socials": [
     {
