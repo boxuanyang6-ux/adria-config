@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.20.0](releases/tag/v1.20.0) | Downloads gain a type filter (images/video/audio/docs/apps/archives, combines with status filter) and one-tap clearing of finished records without deleting files; tab overview can group tabs by site (remembered) |
 | [1.19.0](releases/tag/v1.19.0) | History gains a by-site view (counts and latest visit, tap to expand, long-press to delete all history for that site); filtered or searched bookmarks and history can be deleted in one batch; long-press a tab to close other tabs from the same site (undoable) |
 | [1.18.0](releases/tag/v1.18.0) | Bookmarks sort by recently added, name or oldest first (remembered); move filtered or searched bookmarks to a folder in one batch; long-press history to delete all entries for that site (subdomains untouched) |
 | [1.17.0](releases/tag/v1.17.0) | Bookmark folders can be renamed or dissolved (long-press a folder chip; bookmarks are kept); history grouped by Today/Yesterday/Last 7 days/Earlier; Clear data left the toolbox, remains in Settings |
