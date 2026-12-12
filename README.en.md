@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.7.0](releases/tag/v1.7.0) | Local address-bar suggestions for open tabs, bookmarks and history; automatic page recovery when the renderer is reclaimed; 48dp touch targets |
 | [1.6.3](releases/tag/v1.6.3) | Refresh icon uses the selected Preview 3 design: arc joins the lower wing, tip points upper-left |
 | [1.6.2](releases/tag/v1.6.2) | Counterclockwise refresh arrow; fixed arc and arrowhead alignment |
 | [1.6.1](releases/tag/v1.6.1) | Fixed refresh and orientation-lock arrow alignment |
