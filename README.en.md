@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.25.0](releases/tag/v1.25.0) | Remove duplicate bookmark URLs (newest kept), with a warning when editing a URL into an existing one; filter downloads by source site; sharing bookmarks/history includes the title |
 | [1.24.0](releases/tag/v1.24.0) | Download menu can open the source page; bookmarks can edit their URL (https:// may be omitted); long-press a folder chip to export just that folder |
 | [1.23.0](releases/tag/v1.23.0) | Long-press a download card for its menu (copy/share link, download again, copy file name); bookmarks can be renamed from the long-press menu; long-press a recently closed site header to delete that site's entries as a group |
 | [1.22.0](releases/tag/v1.22.0) | Long-press a tab or recently closed entry in the overview for its menu; recently closed entries can be deleted one by one; bookmark and history menus gain delete-this-entry; downloads show completed count and total size |
