@@ -1,0 +1,106 @@
+# Adria
+
+[简体中文](README.md) · **English**
+
+> Light as nothing, unmistakably its own.
+
+Adria is a native Android browser developed by **Adrian** and published by **Adrian Studio**. Its name comes from Adrian and the Adriatic Sea.
+
+Built around Material You design and Monet wallpaper-based dynamic color, Adria brings everyday browsing into a clean and restrained interface: a bottom tab bar, ad blocking, private browsing, reader mode, a built-in downloader, an offline dictionary, user scripts, and customizable icons and names.
+
+## Download
+
+The latest release is recommended:
+
+- [Download the latest version of Adria](releases/latest)
+- [View all previous releases](releases)
+
+| Version | Highlights |
+| --- | --- |
+| [1.6.2](releases/tag/v1.6.2) | Counterclockwise refresh arrow; fixed arc and arrowhead alignment |
+| [1.6.1](releases/tag/v1.6.1) | Fixed refresh and orientation-lock arrow alignment |
+| [1.6.0](releases/tag/v1.6.0) | Unified Adria branding; customizable icon and name; redesigned About page; cloud configuration and in-app updates |
+| [1.5.0](releases/tag/v1.5.0) | Content release with ad-blocking rules, wallpapers, scripts, an offline dictionary, and shortcut icons |
+| [1.4.4](releases/tag/v1.4.4) | Customizable home page, minimal mode, and address-bar position |
+| [1.0.1](releases/tag/v1.0.1) | Early release; fixed a launch crash |
+
+Each release includes a SHA-256 checksum file for its APK so downloads can be verified.
+
+## Features
+
+### Design and personalization
+
+- Material You design with Monet wallpaper-based dynamic color and dark mode
+- Chinese and English interface, with an option to follow the system language
+- Standard and minimal home pages with adjustable backgrounds, shortcuts, and visible elements
+- Custom in-app display name
+- Four preset launcher icons with monochrome themed-icon layers
+- Home-screen shortcuts with any image and a custom name
+- An About page with a continuously rotating wave container that morphs when tapped
+
+### Browsing
+
+- Multiple tabs with drag-to-reorder, tab overview, and undo for closed tabs
+- Bottom tab bar, with the address bar at either the bottom or the top
+- Private mode, desktop mode, reader mode, and full-screen mode
+- Bing, Baidu, Google, and DuckDuckGo search engines
+- Bookmarks, history, and recent browsing
+- Find in page, page text size, forced dark mode, and no-image mode
+- Long-press links and images to copy, share, download, and more
+
+### Tools
+
+- Ad blocking with built-in EasyList and EasyList China rules
+- Built-in downloader with resumable and multi-threaded segmented downloads
+- Import Via history, bookmarks, tabs, and ad-blocking rules
+- Export and restore Adria data
+- User-script management and built-in scripts
+- Offline dictionary
+- Save pages, view source, sniff resources, and inspect network logs
+- Page translation, local summaries, and text-to-speech
+- Cache size display, cache limits, and one-tap cache clearing
+
+### Cloud content and updates
+
+Starting with Adria 1.6.0, the browser can read cloud configuration published from this repository to display:
+
+- Official social links
+- Announcements and changelogs
+- Home-page title, subtitle, and banner
+- Recommended shortcuts and an optional cloud wallpaper
+- Download information for new versions
+
+In-app updates verify the APK SHA-256 checksum when provided, package name, version code, and signing certificate. Packages that fail verification are rejected.
+
+The cloud configuration contains only public presentation content and update information. It does not contain browsing history, bookmarks, cookies, or passwords.
+
+## Installation
+
+- Requires Android 8.0 or later
+- Package name: `com.bxdigital.browser`
+- Download the APK from GitHub Releases and install it directly
+- If Android blocks installation from unknown apps, allow your file manager or browser to install apps in system settings
+- New versions can be installed over older versions while keeping app data
+
+## About this repository
+
+This repository publishes Adria installation packages, release notes, and cloud configuration.
+
+- `Releases`: Adria APKs and SHA-256 checksum files
+- `adria-config.json`: Cloud configuration read by Adria
+
+The cloud configuration is publicly readable, but only the repository owner can modify it.
+
+## Known limitations
+
+- Adria is based on the system WebView, so web compatibility and rendering depend on the device WebView version
+- QR code support currently uses manual text entry; camera scanning is not built in yet
+- Due to WebView limitations, cookies in private and regular tabs cannot be fully isolated
+- On some launchers, the home-screen icon must be added again after switching preset icons
+
+## Developer
+
+**Adrian**  
+Adrian Studio
+
+Adrian Studio · AI Friend Owen

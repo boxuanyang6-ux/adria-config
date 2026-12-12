@@ -1,5 +1,7 @@
 # Adria
 
+**简体中文** · [English](README.en.md)
+
 > 轻若无物，自有风格。
 
 Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏览器。名字源自 Adrian 与亚得里亚海。
@@ -15,6 +17,8 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.6.2](releases/tag/v1.6.2) | 刷新图标改为逆时针圆形箭头；修复圆弧与箭头衔接变形 |
+| [1.6.1](releases/tag/v1.6.1) | 修复刷新与方向锁定图标的箭头衔接 |
 | [1.6.0](releases/tag/v1.6.0) | 名称统一为 Adria；自定义图标与名字；关于页重做；云端配置与应用内更新 |
 | [1.5.0](releases/tag/v1.5.0) | 内容版；广告规则库、壁纸、脚本库、离线词典与快捷入口图标 |
 | [1.4.4](releases/tag/v1.4.4) | 自定义主页、极简模式与地址栏位置 |
