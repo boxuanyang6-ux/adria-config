@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.10.0](releases/tag/v1.10.0) | QR code for the current page, generated on-device and savable as an image; incognito warning and long-address fallback; non-decoding scan entry removed |
 | [1.9.0](releases/tag/v1.9.0) | Search within Settings; search bookmarks and history when the lists grow; duplicate Downloads entry removed |
 | [1.8.0](releases/tag/v1.8.0) | Search and filter downloads by status; search open tabs in the overview; tap the lock icon for site information and per-site controls |
 | [1.7.0](releases/tag/v1.7.0) | Local address-bar suggestions for open tabs, bookmarks and history; automatic page recovery when the renderer is reclaimed; 48dp touch targets |
