@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.33.0](releases/tag/v1.33.0) | Long-press recommended shortcuts on the home page or official channels on About for a menu (new tab, copy, share, add to home shortcuts); recommendations can be hidden from there and turned back on in Settings; earlier system downloads can be copied, shared or removed by long-press, keeping the file; history date headers show entry counts |
 | [1.32.0](releases/tag/v1.32.0) | Long-pressing home shortcuts and recent entries now opens a menu (new tab, copy, share, edit/remove), matching bookmarks and history; reader mode joins the toolbox display & reading section; Toolbox and Customize menu move from Data to Browsing in Settings |
 | [1.31.0](releases/tag/v1.31.0) | Long-press a site group header in the tab overview to close that group or keep only it (with undo); the toolbox is grouped into page tools, site & privacy, and display & reading, and the offline dictionary joins it; bookmark/history batch actions fit in one scrolling row; the downloads summary shares a row with clearing finished records |
 | [1.30.0](releases/tag/v1.30.0) | Recently closed tabs can reopen as a group: long-press a site or date header to reopen or delete that group, entries from one site group by date, and all recently closed tabs can reopen at once (clearing asks first); history can open its latest 20 entries without searching (one tab per URL) |
