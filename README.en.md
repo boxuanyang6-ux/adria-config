@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.28.0](releases/tag/v1.28.0) | Long-press a site header in the by-site history view to open all of that site's history or delete it; long-press the Ungrouped chip to open or export ungrouped bookmarks; clearing finished downloads is one entry scoped to the current source and type filters (files kept) |
 | [1.27.0](releases/tag/v1.27.0) | With a type filter selected, clear that type's finished download records in one batch (files kept); open all history search results as tabs (one tab per URL); long-press a folder chip to open every bookmark in that folder |
 | [1.26.0](releases/tag/v1.26.0) | Copy title from bookmark/history/recently-closed menus, and sharing recently closed includes the title; with a source filter selected, clear that source's finished download records in one batch (files kept); reopen all recently-closed search results from the overview |
 | [1.25.0](releases/tag/v1.25.0) | Remove duplicate bookmark URLs (newest kept), with a warning when editing a URL into an existing one; filter downloads by source site; sharing bookmarks/history includes the title |
