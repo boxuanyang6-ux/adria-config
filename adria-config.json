@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-12T12:54:11Z",
+  "update": {
+    "versionName": "1.6.0",
+    "versionCode": 12,
+    "downloadUrl": "https:\/\/github.com\/boxuanyang6-ux\/adria-config\/releases\/download\/v1.6.0\/Adria-1.6.0.apk",
+    "changelog": "",
+    "mandatory": false,
+    "apkSize": 0,
+    "apkSha256": ""
+  },
+  "socials": [
+    {
+      "id": "github",
+      "name": "Github",
+      "url": "https:\/\/github.com\/boxuanyang6-ux",
+      "icon": "github",
+      "iconUrl": "",
+      "enabled": true
+    }
+  ],
+  "announcement": {
+    "title": "",
+    "body": "",
+    "url": "",
+    "enabled": false
+  },
+  "home": {
+    "title": "",
+    "subtitle": "",
+    "banner": {
+      "title": "",
+      "body": "",
+      "url": "",
+      "imageUrl": "",
+      "enabled": false
+    },
+    "shortcuts": [],
+    "wallpaperUrl": ""
+  }
+}
