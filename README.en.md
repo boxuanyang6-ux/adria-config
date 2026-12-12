@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.17.0](releases/tag/v1.17.0) | Bookmark folders can be renamed or dissolved (long-press a folder chip; bookmarks are kept); history grouped by Today/Yesterday/Last 7 days/Earlier; Clear data left the toolbox, remains in Settings |
 | [1.16.0](releases/tag/v1.16.0) | Bookmark folders: long-press to move, filter by folder, kept through import/export; tapping a download-complete notification opens the file; notification-off state explained with a path to enable |
 | [1.15.0](releases/tag/v1.15.0) | QR image scanning handles uneven light, shadows and noise; close duplicate tabs from the tab overview; search suggestions pause automatically when the service fails |
 | [1.14.0](releases/tag/v1.14.0) | QR codes can be scanned from images on-device (no network, no camera permission); recently closed tabs list in the tab overview, incognito never recorded; resource sniffer and network log merged into one page |
