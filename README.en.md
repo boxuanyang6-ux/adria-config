@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.14.0](releases/tag/v1.14.0) | QR codes can be scanned from images on-device (no network, no camera permission); recently closed tabs list in the tab overview, incognito never recorded; resource sniffer and network log merged into one page |
 | [1.13.0](releases/tag/v1.13.0) | Selective clear browsing data by category and time range; site information shows location and camera/microphone status (denied by default); expired download-folder access is flagged; game mode merged into fullscreen |
 | [1.12.0](releases/tag/v1.12.0) | Bottom input expands immediately via editing state machine; downloads can save to a chosen folder; optional network search suggestions, off by default, never in incognito; Report site entry removed |
 | [1.11.0](releases/tag/v1.11.0) | One continuous tab-close animation; bottom input expands and rises with the keyboard; reader line spacing/theme memory, progress and reading time |
