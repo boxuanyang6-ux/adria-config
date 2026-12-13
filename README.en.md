@@ -6,7 +6,7 @@
 
 Adria is a native Android browser developed by **Adrian** and published by **Adrian Studio**. Its name comes from Adrian and the Adriatic Sea.
 
-Built around Material You design and Monet wallpaper-based dynamic color, Adria brings everyday browsing into a clean and restrained interface: a bottom tab bar, ad blocking, private browsing, reader mode, a built-in downloader, an offline dictionary, user scripts, and customizable icons and names.
+Built around Material You design and Monet wallpaper-based dynamic color, Adria brings everyday browsing into a clean and restrained interface: a bottom toolbar with a card-grid tab overview, ad blocking, private browsing, reader mode, a built-in downloader, an offline dictionary, user scripts, and customizable icons and names.
 
 ## Download
 
@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.41.0](releases/tag/v1.41.0) | Bottom tab strip removed, Chrome style: one toolbar row, tab count opens a two-column card grid with thumbnails and current-tab highlight, new-tab and search on top; Settings is its own tab; fixed search box expanding past screen width and collapsing late, calmer expansion rising with the keyboard; Toolbox is a small button; update checks can use GitHub Releases directly |
 | [1.40.0](releases/tag/v1.40.0) | Search lives only on the new-tab page as a large capsule with keyboard-bound expansion; search suggestions on by default (never in incognito); bottom toolbar with a central Toolbox; minimal home by default; motion rebuilt to Material 3 Motion |
 | [1.39.0](releases/tag/v1.39.0) | Buttons share a 48dp touch target, so dialog and batch buttons are easier to tap; resetting site settings, restoring the default name, removing the background image, clearing the home URL and restoring the official config source now ask first; settings search understands greeting, custom text, concurrency, dictionary and version |
 | [1.38.0](releases/tag/v1.38.0) | Media resources on the Resources & log page can be searched and load in batches (first 50 rows); the network log shows the latest 50 lines first, copying still copies all, and clearing asks first; Customize menu shows shown/hidden counts and asks before resetting; shortcuts no longer accept duplicate addresses and existing duplicates can be removed in one tap |
