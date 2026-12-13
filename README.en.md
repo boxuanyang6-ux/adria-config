@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.60.0](releases/tag/v1.60.0) | Overlay header polish: bookmarks, history, downloads and other pages capped and centred on landscape and large screens, header titles stay on one line as the spoken page heading, in-page search gains a focus stroke and the keyboard search key dismisses the keyboard keeping the query, About back and title focusable |
 | [1.59.0](releases/tag/v1.59.0) | Home news card polish: section capped and centred on landscape and large screens, source chip set apart from the time, items focusable with spoken title, summary, source and time, Refresh truly disabled while loading, empty state keeps a retry path |
 | [1.58.0](releases/tag/v1.58.0) | Dialog and toast polish: long messages scroll inside the card so buttons stay visible in short landscape windows, long buttons stack on small screens, danger buttons share the pill shape and proper foreground, inputs gain focus stroke and keyboard Next and Done, toasts are capped and centred with readable action colour and no reopen race, bottom sheets gain spoken names |
 | [1.57.0](releases/tag/v1.57.0) | Find-in-page bar polish: shares the bottom bar width cap and centring, tabular steady match count, no results in red with Previous and Next truly disabled, keyboard search key jumps to the next match, screen readers announce which match of how many, reopening during close no longer hides it |
