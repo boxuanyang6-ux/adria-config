@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.58.0](releases/tag/v1.58.0) | Dialog and toast polish: long messages scroll inside the card so buttons stay visible in short landscape windows, long buttons stack on small screens, danger buttons share the pill shape and proper foreground, inputs gain focus stroke and keyboard Next and Done, toasts are capped and centred with readable action colour and no reopen race, bottom sheets gain spoken names |
 | [1.57.0](releases/tag/v1.57.0) | Find-in-page bar polish: shares the bottom bar width cap and centring, tabular steady match count, no results in red with Previous and Next truly disabled, keyboard search key jumps to the next match, screen readers announce which match of how many, reopening during close no longer hides it |
 | [1.56.0](releases/tag/v1.56.0) | Menu and site panel polish: bottom sheets capped and centred on landscape and large screens, rows share a minimum height with two-line labels, informational rows no longer dismiss the sheet, toggling keeps details like the blocked count, cookie clearing and insecure connections marked red, rows focusable with spoken name, detail and switch state |
 | [1.55.0](releases/tag/v1.55.0) | Address capsule and bottom-bar polish: bar capped and centred on landscape and large screens, small-screen buttons share width so Forward never pushes Menu out, true disabled states, tab count spoken with its total, capsule focus stroke deepens as it expands, Cancel measured to its label, no mid-animation taps |
