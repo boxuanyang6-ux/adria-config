@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.62.0](releases/tag/v1.62.0) | Empty state polish: bookmarks, history, downloads, offline pages, resources, scripts and rules share one title-and-guidance layout, the whole block is focusable and spoken once, long copy truncates cleanly, padding tightens on small and short landscape screens, and no-results is told apart from nothing-here-yet |
 | [1.61.0](releases/tag/v1.61.0) | Home clock and greeting polish: greeting, clock and custom text capped and centred on landscape and large screens, long cloud titles and custom text wrap to two lines instead of pushing search away, minimal mode no longer repeats the brand name, the clock refreshes every minute, greeting focusable as the spoken heading |
 | [1.60.0](releases/tag/v1.60.0) | Overlay header polish: bookmarks, history, downloads and other pages capped and centred on landscape and large screens, header titles stay on one line as the spoken page heading, in-page search gains a focus stroke and the keyboard search key dismisses the keyboard keeping the query, About back and title focusable |
 | [1.59.0](releases/tag/v1.59.0) | Home news card polish: section capped and centred on landscape and large screens, source chip set apart from the time, items focusable with spoken title, summary, source and time, Refresh truly disabled while loading, empty state keeps a retry path |
