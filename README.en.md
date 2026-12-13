@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.57.0](releases/tag/v1.57.0) | Find-in-page bar polish: shares the bottom bar width cap and centring, tabular steady match count, no results in red with Previous and Next truly disabled, keyboard search key jumps to the next match, screen readers announce which match of how many, reopening during close no longer hides it |
 | [1.56.0](releases/tag/v1.56.0) | Menu and site panel polish: bottom sheets capped and centred on landscape and large screens, rows share a minimum height with two-line labels, informational rows no longer dismiss the sheet, toggling keeps details like the blocked count, cookie clearing and insecure connections marked red, rows focusable with spoken name, detail and switch state |
 | [1.55.0](releases/tag/v1.55.0) | Address capsule and bottom-bar polish: bar capped and centred on landscape and large screens, small-screen buttons share width so Forward never pushes Menu out, true disabled states, tab count spoken with its total, capsule focus stroke deepens as it expands, Cancel measured to its label, no mid-animation taps |
 | [1.54.0](releases/tag/v1.54.0) | About page polish: content capped and centred on landscape and large screens, feature and channel tiles use two columns on small screens, version pill gets a 48dp target and pills stack when narrow, tiles are focusable with spoken names, section titles and entrance order unified, intro matches the current layout |
