@@ -17,6 +17,7 @@ The latest release is recommended:
 
 | Version | Highlights |
 | --- | --- |
+| [1.40.0](releases/tag/v1.40.0) | Search lives only on the new-tab page as a large capsule with keyboard-bound expansion; search suggestions on by default (never in incognito); bottom toolbar with a central Toolbox; minimal home by default; motion rebuilt to Material 3 Motion |
 | [1.39.0](releases/tag/v1.39.0) | Buttons share a 48dp touch target, so dialog and batch buttons are easier to tap; resetting site settings, restoring the default name, removing the background image, clearing the home URL and restoring the official config source now ask first; settings search understands greeting, custom text, concurrency, dictionary and version |
 | [1.38.0](releases/tag/v1.38.0) | Media resources on the Resources & log page can be searched and load in batches (first 50 rows); the network log shows the latest 50 lines first, copying still copies all, and clearing asks first; Customize menu shows shown/hidden counts and asks before resetting; shortcuts no longer accept duplicate addresses and existing duplicates can be removed in one tap |
 | [1.37.0](releases/tag/v1.37.0) | Offline pages and custom scripts can be searched and load in batches (search appears when there are many items, first 50 rows, deleting keeps the query); home element switches follow the order shown on the home page; settings search understands subpage words like clock, shortcuts, backup and rename |
