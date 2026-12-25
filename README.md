@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.179.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.179.0) | 无痕与系统主题色调对齐白色 Safari：无痕蓝灰表面/容器/字色与系统主题蓝色窗口底/强调色统一中性黑灰整套，浅色下无痕仍以深色整套区分；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.178.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.178.0) | 染色容器文字残留对齐白色 Safari：标签数按钮、当前标签图标、启动器选中行与云端占位字统一中性黑灰，标签数底中性浅灰，快捷入口三色死参数删除；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.177.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.177.0) | 提示条对齐白色 Safari：悬浮提示实色黑底改清透液态玻璃圆角24加边缘亮线，文字与操作按钮中性黑灰；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.176.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.176.0) | 图标井与说明卡染色底对齐白色 Safari：建议/下载图标井与拖拽高亮统一中性浅灰加黑灰图标，下载通知说明实色分组圆角16加发丝描边，失败保留错误色；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
