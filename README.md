@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.174.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.174.0) | 关于页实色分组对齐白色 Safari：品牌卡、更多分组与开发者卡由内容层玻璃改 iOS 实色分组圆角矩形 16 加发丝描边；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.173.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.173.0) | 主页横幅与关于页公告对齐白色 Safari：染色容器底改 iOS 实色分组圆角矩形 16 加发丝描边，标题、正文与关闭改中性色；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.172.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.172.0) | 工具箱内玻璃残留对齐白色 Safari：域名卡与广告规则行由玻璃叠玻璃改 iOS 实色分组圆角矩形 16 加发丝描边，图标井小圆角方形 10；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.171.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.171.0) | 底栏主页与网页态统一为演示小组件三件式（56dp 返回圆钮、地址/搜索胶囊、56dp 菜单圆钮，间距 10、距底 18，乳白清透玻璃），主页胶囊即搜索入口，六钮椭圆长条退役，前进/刷新/标签/新标签/工具箱经菜单进入；椭圆卡片清零，圆角收至 iOS 区间，资讯与列表改实色圆角矩形、来源纯灰字；主页壁纸新增 dharmx/walls、D3Ext/aesthetic-wallpapers、mylinuxforwork/wallpaper 三个 GitHub 源共 12 张，选中下载缓存、注明来源、失败回退，内置保留。 |
