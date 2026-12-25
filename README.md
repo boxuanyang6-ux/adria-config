@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.169.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.169.0) | 阅读模式清椭圆残留对齐白色 Safari：排版控制卡改清透液态玻璃（分层玻璃底加边缘亮线，不实体），字号与空状态按钮去胶囊改平圆角矩形 10，引用/代码/图注块圆角 12，排版片选中去蓝改中性浅灰；正文实色，玻璃只在控件层且清透。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.168.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.168.0) | 站点重构外壳对齐白色 Safari：哔哩哔哩/GitHub/知乎/微博/小红书/淘宝京东/YouTube 七站内容卡实色白卡圆角 16，搜索 iOS 灰底圆角矩形，按钮去椭圆改平圆角矩形（填充中性黑、未填充浅灰）；清透玻璃只留悬浮控件层。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.167.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.167.0) | 关于页对齐白色 Safari：删波浪容器/药丸/格子阵列，更多改 iOS 分组列表行；弹层菜单删实色垫底恢复清透玻璃，底栏更透，总览搜索玻璃层。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.166.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.166.0) | 标签总览对齐白色 Safari：内容卡实色白卡圆角 16 不再全玻璃，当前卡中性描边删药丸徽标，搜索 iOS 灰底圆角矩形，计数纯文字。玻璃只留悬浮控件层。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
