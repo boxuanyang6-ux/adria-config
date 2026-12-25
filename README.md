@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.163.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.163.0) | 液态玻璃透明化修正：极光五彩全删，干净中性底、默认白色界面、单一强调色；玻璃严格按青音 Skill 预设参数，背景透出柔化、边缘折射高光；设置整面玻璃化。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.162.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.162.0) | 全部界面重构滚动第三版：工具箱整面真液态玻璃化——磁贴 GlassPanel 折射渲染（开启水晶档、关闭磨砂档、按压镜片形变），域名卡/规则行/图标底换玻璃层，定制菜单磁贴同步。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.161.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.161.0) | 全部界面重构滚动第二版：标签总览整面真液态玻璃化——卡片 GlassPanel 折射渲染（当前水晶档、其余磨砂档、按压镜片形变），搜索胶囊/计数/标识/占位换玻璃层；筛选片全界面玻璃化。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.160.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.160.0) | 全面视觉重构：完全摒弃旧风格，接入青音真液态玻璃核心（Qyin Liquid Glass 3.0.1，MIT）——主页搜索与地址胶囊、悬浮玻璃 dock 底栏、建议面板、查找栏、弹层与弹窗真折射渲染，开关换 GlassSwitch 镜片拇指；深空极光色板、主页大字阶重构图；弹簧物理驱动转场与按压，打断继承速度。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
