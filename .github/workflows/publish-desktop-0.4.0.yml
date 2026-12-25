@@ -1,0 +1,70 @@
+name: Publish Adria Desktop 0.4.0
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download parts and reassemble
+        run: |
+          set -euo pipefail
+          curl -fL -o win.part00 "https://muse.ai/files/1417951444743894/2409614226470535/vw8fpg0877vakqb5deicd6km/Adria-Desktop-0.4.0-windows-x64.zip.part00"
+          curl -fL -o win.part01 "https://muse.ai/files/1417951444743894/1405952788138948/lu3kfin167k9d7wwjlxyuage/Adria-Desktop-0.4.0-windows-x64.zip.part01"
+          curl -fL -o app.part00 "https://muse.ai/files/1417951444743894/1565281042326312/qrduhttrogzkco6pcnvxyhhm/Adria-Desktop-0.4.0-linux-x86_64.AppImage.part00"
+          curl -fL -o app.part01 "https://muse.ai/files/1417951444743894/1739329404418110/0pmntvm6iup7pfizz9j3vsfd/Adria-Desktop-0.4.0-linux-x86_64.AppImage.part01"
+          curl -fL -o tar.part00 "https://muse.ai/files/1417951444743894/1233927678992906/akavua7udy2jqm4wchs96ydl/Adria-Desktop-0.4.0-linux-x64.tar.gz.part00"
+          curl -fL -o tar.part01 "https://muse.ai/files/1417951444743894/1381125474040638/hp0693v4dla233ackijlb0e9/Adria-Desktop-0.4.0-linux-x64.tar.gz.part01"
+          cat win.part00 win.part01 > Adria-Desktop-0.4.0-windows-x64.zip
+          cat app.part00 app.part01 > Adria-Desktop-0.4.0-linux-x86_64.AppImage
+          cat tar.part00 tar.part01 > Adria-Desktop-0.4.0-linux-x64.tar.gz
+          echo "120a91569ed95596190f7c08ecf5af42c61d846a3b225de81389bac4bf55bec8  Adria-Desktop-0.4.0-windows-x64.zip" > Adria-Desktop-0.4.0-windows-x64.zip.sha256
+          echo "02131646fb66a5475173560e943fe2a9bf76e1f63676071c8b412434aa60bc70  Adria-Desktop-0.4.0-linux-x86_64.AppImage" > Adria-Desktop-0.4.0-linux-x86_64.AppImage.sha256
+          echo "09732eda8995bd49cf54e0c59c936f038d860e30c720fcae6ceaaa1d03644baa  Adria-Desktop-0.4.0-linux-x64.tar.gz" > Adria-Desktop-0.4.0-linux-x64.tar.gz.sha256
+          sha256sum -c Adria-Desktop-0.4.0-windows-x64.zip.sha256 Adria-Desktop-0.4.0-linux-x86_64.AppImage.sha256 Adria-Desktop-0.4.0-linux-x64.tar.gz.sha256
+          ls -l Adria-Desktop-0.4.0-*
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'EOF'
+          # Adria 电脑端 0.4.0 更新日志
+
+          发布日期：2026 年 12 月 13 日
+
+          轻若无物，自有风格。
+
+          本版新增阅读模式，长文章去掉导航与侧边栏，只留正文。
+
+          ## 本次更新
+
+          - F9、工具栏书形按钮或右键菜单进入阅读模式，Esc 退出
+          - 自动提取文章正文：标题、作者、日期、段落层级、引用、列表、
+            代码、图片与图注
+          - 行宽封顶，字号、行距与主题（自动/浅色/深色/护眼）可调并记住
+          - 顶部阅读进度、字数与预计阅读时长
+          - 提取不到正文时显示说明，可一键返回原网页
+          - 文章只留在窗口内存；无痕窗口同样可用且不落盘
+
+          ## 下载
+
+          - Windows 10/11 64 位：`Adria-Desktop-0.4.0-windows-x64.zip`
+            解压后运行 `Adria.exe`，免安装。未签名，首次运行可能出现
+            SmartScreen 提示，请先核对 SHA-256。
+          - Linux 64 位：`Adria-Desktop-0.4.0-linux-x86_64.AppImage`
+            或 `Adria-Desktop-0.4.0-linux-x64.tar.gz`。
+
+          ## 说明
+
+          - 包内含完整 Chromium 内核，体积较大。
+          - 广告拦截为基础域名规则，不是完整 EasyList 引擎。
+          - 数据只保存在本地，无账号、无云同步、无遥测。
+          - Windows 包为交叉构建，未在真机实测；问题请反馈。
+
+          ---
+
+          Adrian Studio
+          EOF
+          gh release create desktop-v0.4.0 Adria-Desktop-0.4.0-windows-x64.zip Adria-Desktop-0.4.0-windows-x64.zip.sha256 Adria-Desktop-0.4.0-linux-x86_64.AppImage Adria-Desktop-0.4.0-linux-x86_64.AppImage.sha256 Adria-Desktop-0.4.0-linux-x64.tar.gz Adria-Desktop-0.4.0-linux-x64.tar.gz.sha256 --repo "$GITHUB_REPOSITORY" --title "Adria Desktop 0.4.0" --notes-file notes.md --latest=false
