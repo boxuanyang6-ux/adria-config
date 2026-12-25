@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.182.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.182.0) | 分组容器发丝描边对齐白色 Safari：设置分组卡与导入选项区实色加发丝描边，与内容卡/文本块同口径，设置卡保留 iOS 圆角10、导入区圆角16；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.181.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.181.0) | 文本内容块发丝描边对齐白色 Safari：源码正文、网络日志、朗读当前句与 AI 摘要行实色圆角16加发丝描边，与内容卡同口径；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.180.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.180.0) | 内容卡发丝描边补齐对齐白色 Safari：下载卡、脚本行与关于页社媒格实色圆角16加发丝描边，与站点卡/工具箱内分组/横幅公告/关于三卡/列表行同口径；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.179.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.179.0) | 无痕与系统主题色调对齐白色 Safari：无痕蓝灰表面/容器/字色与系统主题蓝色窗口底/强调色统一中性黑灰整套，浅色下无痕仍以深色整套区分；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
