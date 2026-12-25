@@ -17,6 +17,7 @@ Adria 是由 **Adrian** 开发、**Adrian Studio** 出品的原生 Android 浏�
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.172.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.172.0) | 工具箱内玻璃残留对齐白色 Safari：域名卡与广告规则行由玻璃叠玻璃改 iOS 实色分组圆角矩形 16 加发丝描边，图标井小圆角方形 10；弹层与底栏保持清透液态玻璃不实体，底栏演示三件不动。 |
 | [1.171.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.171.0) | 底栏主页与网页态统一为演示小组件三件式（56dp 返回圆钮、地址/搜索胶囊、56dp 菜单圆钮，间距 10、距底 18，乳白清透玻璃），主页胶囊即搜索入口，六钮椭圆长条退役，前进/刷新/标签/新标签/工具箱经菜单进入；椭圆卡片清零，圆角收至 iOS 区间，资讯与列表改实色圆角矩形、来源纯灰字；主页壁纸新增 dharmx/walls、D3Ext/aesthetic-wallpapers、mylinuxforwork/wallpaper 三个 GitHub 源共 12 张，选中下载缓存、注明来源、失败回退，内置保留。 |
 | [1.170.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.170.0) | 全局按钮与页内搜索清椭圆残留对齐白色 Safari：弹窗、列表与各页按钮改平圆角矩形 10（填充中性黑、未填充浅灰），危险按钮与提示操作同步；设置/书签/历史页内搜索改 iOS 灰底圆角矩形，建议图标小圆角方形；悬浮底栏、地址胶囊与弹层保持清透液态玻璃不实体。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
 | [1.169.0](https://github.com/boxuanyang6-ux/adria-config/releases/tag/v1.169.0) | 阅读模式清椭圆残留对齐白色 Safari：排版控制卡改清透液态玻璃（分层玻璃底加边缘亮线，不实体），字号与空状态按钮去胶囊改平圆角矩形 10，引用/代码/图注块圆角 12，排版片选中去蓝改中性浅灰；正文实色，玻璃只在控件层且清透。主页仍无添加入口，快捷入口只能在设置-自定义主页添加。 |
